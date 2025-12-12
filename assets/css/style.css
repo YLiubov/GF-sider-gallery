@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #1111110e;
+    /* необязательно, просто чтобы было видно центр */
+}
+
+#slideshow-container {
+    width: 80rem;
+    overflow: hidden;
+}
+
+.slide img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+.slide {
+    display: none;
+}
+
+.prev,
+.next {
+    position: absolute;
+    bottom: 3em;
+    font-size: 25px;
+    letter-spacing: 0.2em;
+    cursor: pointer;
+    color: black;
+    opacity: 0.4;
+    user-select: none;
+}
+
+.prev {
+    left: 45%;
+}
+
+.next {
+    left: 55%;
+}
+
+.prev:hover,
+.next:hover {
+    opacity: 1;
+}
